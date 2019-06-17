@@ -1,6 +1,6 @@
 ### Welcome to the bkSQL wiki!
 
-Here you can find samples, demonstrations, error codes and everythings a Wiki should have!
+Here you can find samples, demonstrations, error codes and more!
 
 Feel free to make any improvements.
 
