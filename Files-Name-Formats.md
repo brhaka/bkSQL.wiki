@@ -22,7 +22,7 @@ E.G. **mydb_2019-01-01_12-30-30.exe**
 
 ### SQL:
 
-SQL files are stored in specified Save Location, with the current name format:
+SQL files are backup results. They're stored in specified Save Location, with the current name format:
 
 [year][month][day]**-**[hour][minute][second]**.sql**
 
